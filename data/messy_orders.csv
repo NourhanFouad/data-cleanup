@@ -1,0 +1,9 @@
+Date , Customer , Amount , Phone , Notes
+2026-03-01 ,  Sara   Adel ,"EGP 1,250.50" , 0100 111 2222 ,
+01/03/2026 , Omar Hassan , 340 , +20 122 333 4444 , paid
+٢٠٢٦-٠٣-٠٥ , Mona , ٩٥٫٠ , 0100 999 8888 , arabic digits
+2026-03-01 , sara adel , 1250.50 , 01001112222 , duplicate of row 1
+not-a-date , Ali , 100 , 0100 777 6666 ,
+, , , ,
+2026-03-07 , No Amount , , 0100 555 4444 ,
+2026-03-09 , Hoda , "EGP 2,400" , 0122 000 1111 , bulk order
